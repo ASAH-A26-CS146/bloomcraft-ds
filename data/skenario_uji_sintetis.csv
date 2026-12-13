@@ -1,0 +1,31 @@
+id_skenario,kategori_uji,input_acara,input_budget,input_warna,query_pelanggan,ekspektasi_sistem,label_data
+SCN-01,Normal,valentine,15000,merah,Cari bunga merah untuk kado Valentine budget Rp15.000,Mengembalikan produk bunga merah cocok valentine dengan harga <= 15000,Simulasi
+SCN-02,Normal,valentine,25000,pink,Cari bunga atau wrap pink untuk Valentine maksimal Rp25.000,Mengembalikan komponen pink cocok valentine dengan efisiensi budget optimal,Simulasi
+SCN-03,Normal,anniversary,15000,merah,Cari tangkai bunga merah elegan untuk anniversary budget Rp15.000,Mengembalikan bunga merah cocok anniversary harga <= 15000,Simulasi
+SCN-04,Normal,anniversary,25000,putih,Cari komponen putih untuk rangkaian anniversary maksimal Rp25.000,Mengembalikan item putih cocok anniversary harga <= 25000,Simulasi
+SCN-05,Normal,anniversary,15000,ungu,Cari bunga ungu untuk kado anniversary budget Rp15.000,Mengembalikan Orchid/Lili/Peony ungu cocok anniversary,Simulasi
+SCN-06,Normal,wisuda,15000,kuning,Cari bunga kuning cerah untuk wisuda teman budget Rp15.000,Mengembalikan bunga kuning cocok wisuda (Matahari/Anthurium),Simulasi
+SCN-07,Normal,wisuda,25000,biru,Cari bunga atau wrap biru untuk hadiah wisuda maksimal Rp25.000,Mengembalikan item biru cocok wisuda harga <= 25000,Simulasi
+SCN-08,Normal,wisuda,25000,hitam,Cari wrap atau pita hitam untuk wisuda budget Rp25.000,Mengembalikan Wrap Hitam Matte atau Pita Satin Hitam cocok wisuda,Simulasi
+SCN-09,Normal,ulang tahun,15000,oranye,Cari bunga oranye ceria untuk ulang tahun budget Rp15.000,Mengembalikan bunga oranye cocok ulang tahun harga <= 15000,Simulasi
+SCN-10,Normal,ulang tahun,15000,pink,Cari bunga pink untuk ulang tahun sahabat budget Rp15.000,Mengembalikan bunga pink cocok ulang tahun harga <= 15000,Simulasi
+SCN-11,Normal,ulang tahun,25000,kuning,Cari komponen kuning untuk ulang tahun maksimal Rp25.000,Mengembalikan item kuning cocok ulang tahun harga <= 25000,Simulasi
+SCN-12,Normal,hari ibu,15000,pink,Cari bunga pink lembut untuk Hari Ibu budget Rp15.000,Mengembalikan bunga pink cocok hari ibu harga <= 15000,Simulasi
+SCN-13,Normal,hari ibu,25000,putih,Cari komponen putih anggun untuk Hari Ibu maksimal Rp25.000,Mengembalikan item putih cocok hari ibu harga <= 25000,Simulasi
+SCN-14,Normal,just because flowers,15000,putih,Cari bunga putih simpel untuk kejutan kasual Rp15.000,Mengembalikan bunga putih cocok just because flowers,Simulasi
+SCN-15,Normal,just because flowers,25000,hijau,Cari komponen hijau segar untuk hadiah kasual maksimal Rp25.000,Mengembalikan item hijau cocok just because flowers,Simulasi
+SCN-16,Multi-Warna,valentine,25000,pink/putih,Cari komponen kombinasi pink/putih untuk Valentine maksimal Rp25.000,Mengembalikan item berwarna pink atau putih cocok valentine,Simulasi
+SCN-17,Multi-Warna,anniversary,15000,merah/burgundy,Cari bunga bernuansa merah/burgundy untuk anniversary Rp15.000,Mengembalikan bunga merah atau burgundy cocok anniversary,Simulasi
+SCN-18,Multi-Warna,wisuda,25000,hitam/biru,Cari item bernuansa hitam/biru untuk wisuda maksimal Rp25.000,Mengembalikan komponen hitam atau biru cocok wisuda,Simulasi
+SCN-19,Multi-Warna,ulang tahun,15000,kuning/oranye,Cari bunga ceria kuning/oranye untuk ulang tahun Rp15.000,Mengembalikan bunga kuning atau oranye cocok ulang tahun,Simulasi
+SCN-20,Multi-Warna,hari ibu,25000,pink/lilac,Cari komponen nuansa pink/lilac untuk Hari Ibu maksimal Rp25.000,Mengembalikan item pink atau lilac cocok hari ibu,Simulasi
+SCN-21,Multi-Warna,just because flowers,15000,putih/krem,Cari komponen putih/krem untuk hadiah kasual Rp15.000,Mengembalikan item putih atau krem cocok just because flowers,Simulasi
+SCN-22,Warna bebas,valentine,25000,bebas,Rekomendasikan produk terbaik untuk Valentine warna bebas budget Rp25.000,Mengembalikan item cocok valentine skor tertinggi dengan bonus warna bebas +15,Simulasi
+SCN-23,Warna bebas,anniversary,25000,bebas,Rekomendasikan produk terbaik untuk anniversary warna bebas Rp25.000,Mengembalikan item cocok anniversary skor tertinggi warna bebas,Simulasi
+SCN-24,Warna bebas,wisuda,25000,bebas,Rekomendasikan produk wisuda warna bebas maksimal Rp25.000,Mengembalikan item cocok wisuda skor tertinggi warna bebas,Simulasi
+SCN-25,Warna bebas,hari ibu,20000,bebas,Rekomendasikan komponen Hari Ibu warna bebas maksimal Rp20.000,Mengembalikan item cocok hari ibu harga <= 20000,Simulasi
+SCN-26,Warna bebas,ulang tahun,100000,bebas,Rekomendasikan buket ulang tahun untuk budget mahasiswa <= Rp100.000 warna bebas,Mengembalikan rakitan buket dinamis 3 tangkai + Wrap + Pita + Filler (Rp92.000) cocok ulang tahun,Simulasi
+SCN-27,Edge Case,just because flowers,10000,hijau,Cari komponen hijau dengan budget pas harga termurah katalog Rp10.000,Hanya mengembalikan Filler Daun Monstera Eukaliptus (Rp10.000),Simulasi
+SCN-28,Edge Case,wisuda,12000,biru,Cari komponen biru dengan budget mepet Rp12.000,Hanya mengembalikan Pita Satin Biru (Rp12.000) tanpa meloloskan bunga Rp15.000,Simulasi
+SCN-29,Edge Case,valentine,5000,pink,Cari produk Valentine warna pink di bawah harga termurah Rp10.000,Mengembalikan daftar kosong [] karena budget di bawah harga termurah katalog,Simulasi
+SCN-30,Edge Case,anniversary,0,merah,Cari produk anniversary dengan budget nol Rp0,Mengembalikan daftar kosong [] secara aman tanpa crash,Simulasi
